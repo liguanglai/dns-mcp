@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.so
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets / local config (do NOT commit AccessKey or .env)
+.env
+*.env
+.envrc
+*-AccessKey.csv
+secrets/
+
+# Build artifacts
+*.tgz
+*.tar.gz
